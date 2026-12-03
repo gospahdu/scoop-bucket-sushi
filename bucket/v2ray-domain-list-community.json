@@ -1,11 +1,11 @@
 {
-    "version": "20261202092231",
+    "version": "20261203122625",
     "description": "Geosite and domain data for V2Ray (official)",
     "homepage": "https://github.com/v2fly/domain-list-community",
     "license": "MIT",
     "depends": "v2ray",
-    "url": "https://github.com/v2fly/domain-list-community/releases/download/20261202092231/dlc.dat",
-    "hash": "7147a104390904a88d0b420252174595f37939d1c6f5e0321d979c2414e839a8",
+    "url": "https://github.com/v2fly/domain-list-community/releases/download/20261203122625/dlc.dat",
+    "hash": "4c99ad27d1fbcdcd70b7cc820bb66823ee568aea771fae2295d8ffca3be59aa5",
     "installer": {
         "script": [
             "if (-not (Test-Path \"$persist_dir\\v2ray-domain-list-community\")) {",
