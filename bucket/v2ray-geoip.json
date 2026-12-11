@@ -1,11 +1,11 @@
 {
-    "version": "202611080027",
+    "version": "202612050636",
     "description": "GeoIP data for V2Ray (official)",
     "homepage": "https://github.com/v2ray/geoip",
     "license": "MIT",
     "depends": "v2ray",
-    "url": "https://github.com/v2ray/geoip/releases/download/202611080027/geoip.dat",
-    "hash": "eedb24b3b9fcba27e06b92c0428dab90d9496083091ae4cf39e11387fd99d0e2",
+    "url": "https://github.com/v2ray/geoip/releases/download/202612050636/geoip.dat",
+    "hash": "abfb82e23d03573848fd58c2504813a95ad409abec6e2b234f287a69bae54579",
     "installer": {
         "script": [
             "if (-not (Test-Path \"$persist_dir\\v2ray-geoip\")) {",
